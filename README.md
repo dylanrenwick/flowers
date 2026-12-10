@@ -35,9 +35,9 @@ Some examples of what **Action** cards might look like:
 </p>
 
 > [!NOTE]
-> Clip Petas allows you to adjust your own strategy and mitigates getting disadvantaged by early decisions
-> Forage can be used to try and get flowers you want, but can also be used to deny cards; remember when you play a flower you choose to add it to your bouquet or discard it.
-> Compost enables mind games and politicking. 
+> - Clip Petals allows you to adjust your own strategy and mitigates getting disadvantaged by early decisions
+> - Forage can be used to try and get flowers you want, but can also be used to deny cards; remember when you play a flower you choose to add it to your bouquet or discard it.
+> - Compost enables mind games and politicking. 
 
 ### Retain
 Under normal play, when a player reveals a card from the top of the deck on their turn, the card is played immediately; If it is an **Action** it takes effect immediately, and if it is a **Flower** the player must either add it to their **Bouquet** or discard it immediately.  
@@ -52,4 +52,7 @@ Some examples of what **Retain** cards might look like:
 
 > [!NOTE]
 > Retain actions should offer some reason to not always want to play them immediately.
+> - Revive allows you to wait until a flower you want is in the discard pile
+> - Rethink allows you to adjust your strategy, but only once your endgame is reached
+> - Sabotage allows you to attack another player, but lets them choose the damage, and cannot be used if you've already solidified your position.
 
