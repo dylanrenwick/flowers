@@ -36,6 +36,7 @@ Some examples of what **Action** cards might look like:
 
 > [!NOTE]
 > - Clip Petals allows you to adjust your own strategy and mitigates getting disadvantaged by early decisions
+>   Because actions *must* be played when revealed from the deck, Clip Petals could be disasterous for a player who already has a strong bouquet.
 > - Forage can be used to try and get flowers you want, but can also be used to deny cards; remember when you play a flower you choose to add it to your bouquet or discard it.
 > - Compost enables mind games and politicking. 
 
