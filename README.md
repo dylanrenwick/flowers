@@ -5,6 +5,11 @@ All players play from a single shared deck (face down), and a single shared disc
 The game operates on a turn cycle, with each player taking their turn in sequence.  
 On a player's turn, they can play a card from their hand, or they can reveal and play a card from the top of the deck.
 
+> [!NOTE]
+> I'm not currently sure when the game ends.  
+> A player completing their bouquet was my initial thought, but this encourages speed over strategy; if the game ends as soon as *a* player has 5 flowers, they have at least 1 more flower than all other players and are likely the winner.  
+> The deck being empty is a more reasonable end condition, but makes total deck composition and size very important to balance and game length.
+
 # Cards
 Cards come in two main forms: **Flowers** and **Actions**.
 
