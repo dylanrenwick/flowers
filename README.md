@@ -5,10 +5,8 @@ All players play from a single shared deck (face down), and a single shared disc
 The game operates on a turn cycle, with each player taking their turn in sequence.  
 On a player's turn, they can play a card from their hand, or they can reveal and play a card from the top of the deck.
 
-> [!NOTE]
-> I'm not currently sure when the game ends.  
-> A player completing their bouquet was my initial thought, but this encourages speed over strategy; if the game ends as soon as *a* player has 5 flowers, they have at least 1 more flower than all other players and are likely the winner.  
-> The deck being empty is a more reasonable end condition, but makes total deck composition and size very important to balance and game length.
+The game continues until a player's bouquet is worth 20 points. As soon as a player's bouquet becomes worth 20 points, the game is over and that player wins.  
+If a single game action simultaneously causes more than 1 bouquet to become worth 20 or more points, the higher scoring bouquet wins. In the event of a tie, the active player wins.
 
 # Cards
 Cards come in two main forms: **Flowers** and **Actions**.
@@ -25,7 +23,8 @@ Different **Flowers** score differently. Some examples of what **Flower** cards 
 </p>
 
 > [!NOTE]
-> Score numbers are for demonstrative purposes only, balance comes later.
+> When balancing flowers, it's important to consider that with a target score of 20 points, and a maximum of 5 flowers in the bouquet, the average score per flower of a winning bouquet must be 4 or greater.
+> This makes flowers that cannot score 4 points less valuable.
 
 ## Actions
 **Actions** do things. They allow players to manipulate the game state and exert strategy beyond simply selecting their flowers.
@@ -60,5 +59,4 @@ Some examples of what **Retain** cards might look like:
 > Retain actions should offer some reason to not always want to play them immediately.
 > - Revive allows you to wait until a flower you want is in the discard pile
 > - Rethink allows you to adjust your strategy, but only once your endgame is reached
-> - Sabotage allows you to attack another player, but lets them choose the damage, and cannot be used if you've already solidified your position.
 
