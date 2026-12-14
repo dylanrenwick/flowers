@@ -19,9 +19,9 @@ A **Bouquet** is a row of up to 5 flowers arranged face up in front of the playe
 
 Different **Flowers** score differently. Some examples of what **Flower** cards might look like:
 <p>
-    <img src="img/card_flower_rose.png" hspace="10">
-    <img src="img/card_flower_daisy.png" hspace="10">
-    <img src="img/card_flower_orchid.png" hspace="10">
+    <img width="200" src="img/card_flower_rose.png" hspace="10">
+    <img width="200" src="img/card_flower_daisy.png" hspace="10">
+    <img width="200" src="img/card_flower_orchid.png" hspace="10">
 </p>
 
 > [!NOTE]
@@ -34,9 +34,9 @@ Many **Actions** will involve manipulating the deck in some way. As the deck is 
 
 Some examples of what **Action** cards might look like:
 <p>
-    <img src="img/card_action_clippetals.png" hspace="10">
-    <img src="img/card_action_forage.png" hspace="10">
-    <img src="img/card_action_compost.png" hspace="10">
+    <img width="200" src="img/card_action_clippetals.png" hspace="10">
+    <img width="200" src="img/card_action_forage.png" hspace="10">
+    <img width="200" src="img/card_action_compost.png" hspace="10">
 </p>
 
 > [!NOTE]
@@ -51,9 +51,9 @@ Some actions include the **Retain** keyword. When revealed, these cards can inst
 
 Some examples of what **Retain** cards might look like:
 <p>
-    <img src="img/card_retain_revive.png" hspace="10">
-    <img src="img/card_retain_rethink.png" hspace="10">
-    <img src="img/card_retain_sabotage.png" hspace="10">
+    <img width="200" src="img/card_retain_revive.png" hspace="10">
+    <img width="200" src="img/card_retain_rethink.png" hspace="10">
+    <img width="200" src="img/card_retain_sabotage.png" hspace="10">
 </p>
 
 > [!NOTE]
