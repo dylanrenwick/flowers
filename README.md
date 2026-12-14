@@ -53,7 +53,7 @@ Some examples of what **Retain** cards might look like:
 <p>
     <img width="200" src="img/card_retain_revive.png" hspace="10">
     <img width="200" src="img/card_retain_rethink.png" hspace="10">
-    <img width="200" src="img/card_retain_sabotage.png" hspace="10">
+    <img width="200" src="img/card_retain_goodharvest.png" hspace="10">
 </p>
 
 > [!NOTE]
